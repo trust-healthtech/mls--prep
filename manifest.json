@@ -1,24 +1,24 @@
 
 {
-  "id": "/",
-  "name": "TRUST HEALTH TECH | MLS Essential Academic Study Node",
-  "short_name": "THT MLS Prep",
-  "description": "Nigerian Medical Laboratory Science academic study companion by TRUST HEALTH TECH.",
-  "start_url": "/",
-  "scope": "/",
+  "id": "./",
+  "name": "MLS PREP | Trust Health Tech",
+  "short_name": "MLS PREP",
+  "description": "A Medical Laboratory Science academic study companion by Trust Health Tech (THT), supporting structured learning, CBT practice, interactive recall and clinical calculation tools.",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#edf6ff",
-  "theme_color": "#06234b",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "/icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
