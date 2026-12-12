@@ -8,6 +8,18 @@
       "destination": "/api/:path*"
     },
     {
+      "source": "/sitemap.xml",
+      "destination": "/sitemap.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "/robots.txt"
+    },
+    {
+      "source": "/previews/:path*",
+      "destination": "/previews/:path*"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
