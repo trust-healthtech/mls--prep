@@ -3,25 +3,38 @@
 ### 🎓 MLS PREP by Trust HealthTech
 ### Study Smarter. Build Confidence. Excel.
 
-[[Live App](https://img.shields.io/badge/LIVE_APP-mls--prep.netlify.app-0F172A?style=for-the-badge)](https://mls-prep.netlify.app)
-[[Volumes](https://img.shields.io/badge/15_VOLUMES-0F172A?style=for-the-badge)](https://mls-prep.netlify.app)
-[[Topics](https://img.shields.io/badge/250%2B_TOPICS-2563EB?style=for-the-badge)](https://mls-prep.netlify.app)
-[[AI Tutor](https://img.shields.io/badge/THT_AI_ASSISTANT-2563EB?style=for-the-badge)](https://mls-prep.netlify.app)
-[[Calculators](https://img.shields.io/badge/10_CALCULATORS-059669?style=for-the-badge)](https://mls-prep.netlify.app)
+[Live App](https://img.shields.io/badge/LIVE_APP-mls--prep.netlify.app-0F172A?style=for-the-badge)
+[Foundation](https://img.shields.io/badge/FREE_FOUNDATION-10_PDFs-059669?style=for-the-badge)
+[Core Lab](https://img.shields.io/badge/CORE_LAB_3--IN--1-₦500-2563EB?style=for-the-badge)
+[Exam-Cracker](https://img.shields.io/badge/EXAM--CRACKER-₦1000_EACH-7C3AED?style=for-the-badge)
+[Store](https://img.shields.io/badge/STORE-Selar-FF6B00?style=for-the-badge)
+
+Live App: https://mls-prep.netlify.app
+Store: https://selar.com/m/trusthealthtech
 
 </div>
 
 ---
+
+### 📚 MLS Syllabus Hub — TRUST HEALTH TECH · MLS PREP DIGITAL LIBRARY
+
+**YOUR MLS STUDY DESK**
+Study smarter. Build confidence. Excel.
+Explore foundation notes, level-based Core Lab bundles and specialist Exam-Cracker guides. Preview the learning value before you choose what to open or purchase.
+
+- ✓ Clear topic coverage
+- ✓ Preview before purchase
+- ✓ Instant access after checkout
 
 ### 📊 What Is Inside the App
 
 | | Details |
 |---|---|
 | **🤖 AI Assistant** | THT MLS AI Assistant • Type or Voice • Read Aloud • Exam Traps • Quick Recall |
-| **🧮 Calculators** | 10 Clinical Lab Utilities • Works Offline |
+| **🧮 Calculators** | Micro Calculations • Clinical formulas & lab tools • Works Offline |
 | **🎯 CBT Centre** | MLS CBT Examination Centre • Timer • Saved Questions • Instant Feedback |
-| **📚 Library** | FREE Foundation Corridor (10 PDFs) + Exam Crackers Guide |
-| **🧠 Coverage** | 250+ Searchable Topics • 15 Volumes (100L - 500L) |
+| **📚 Library** | MLS Syllabus Hub • Free Foundation + Core Lab 3-in-1 + Exam-Cracker Vault |
+| **🛒 Store** | All paid PDFs checkout securely on Selar — https://selar.com/m/trusthealthtech |
 
 ### 🤖 THT MLS AI Assistant
 
@@ -30,7 +43,7 @@ Ask a question by typing or using the microphone. It explains concepts, highligh
 - Live AI when online, with offline study support when offline
 - Flexible, scrollable, calm and easy to read — no burnout
 
-### 🧮 Clinical Lab Utilities
+### 🧮 Micro Calculations — Clinical Lab Utilities
 
 1. Body Mass Index (BMI)
 2. Dilution Calculator (C1V1 = C2V2)
@@ -49,7 +62,7 @@ Verified against MLSCN, WHO, KDIGO (2021 CKD-EPI), and Dacie & Lewis standards. 
 
 CBT-style practice with timer, question bank, saved questions, and instant feedback. Built for speed, accuracy, and exam confidence.
 
-### 📚 Library — FREE FOUNDATION CORRIDOR · 10 PDFs
+### 📖 FREE FOUNDATION — 10 Foundation PDFs · 100L
 
 **100L FOUNDATION COLLECTION — OPEN LAB STUDY PDFs**
 Open-access foundation resources for 100L students. 100% FREE.
@@ -67,13 +80,41 @@ Open-access foundation resources for 100L students. 100% FREE.
 | 9 | **CHM 102 — Organic Chemistry Fundamentals** — Carbon hybridization states, active functional groups, and structural biomolecules. | COMING SOON |
 | 10 | **BIO 102 — General Zoology & Human Tissues** — Clinical parasite classifications, arthropod vector taxonomy, and human tissue profiles. | COMING SOON |
 
-OPEN PDF = Open in app. COMING SOON = Grey, disabled, coming soon. All 10 are 100% FREE — no price, no paywall.
+### 📚 CORE LAB 3-IN-1 — 3 Manuals Per Level · ₦500 Each
 
-### 💰 Exam Crackers Guide — Premium
+**CORE LAB 3-IN-1 BUNDLES**
+Three useful core laboratory study PDFs in each level-based pack. Each bundle is ₦500.
 
-Complete MLS Bundle — 15 Volumes + 250+ Topics + AI Tutor + Past Questions Pack (2021-2025).
+| Bundle | Includes | Price | Buy |
+| :--- | :--- | :--- | :--- |
+| **200L · Foundation Level Complete Pack** | 3 PDFs in one pack | **₦500** | [Get Bundle →](https://selar.com/m/trusthealthtech) |
+| **300L · Intermediate Level Complete Pack** | 3 PDFs in one pack | **₦500** | [Get Bundle →](https://selar.com/m/trusthealthtech) |
+| **400L · Advanced Level Complete Pack** | 3 PDFs in one pack | **₦500** | [Get Bundle →](https://selar.com/m/trusthealthtech) |
+| **500L · Professional Level Complete Pack** | 3 PDFs in one pack | **₦500** | [Get Bundle →](https://selar.com/m/trusthealthtech) |
 
-FREE FOUNDATION CORRIDOR = FREE badge. EXAM CRACKERS GUIDE = PREMIUM badge. Separate sections, no confusion.
+### 🏆 EXAM-CRACKER VAULT — 12 Specialist Guides · ₦1,000 Each
+
+**ELITE · 15-PAGE EXAM-CRACKERS**
+Twelve focused paid guides for difficult calculations, interpretation and laboratory problem-solving. Each guide is ₦1,000.
+
+| # | Guide | Price | Buy |
+| :--- | :--- | :--- | :--- |
+| 1 | **MLS 409 — Westgard & Levey-Jennings** — 15-Page Guide | ₦1,000 | [Buy Now →](https://selar.com/m/trusthealthtech) |
+| 2 | **MLS 408 — Sensitivity & Specificity** — 15-Page Guide | ₦1,000 | [Buy Now →](https://selar.com/m/trusthealthtech) |
+| 3 | **MLS 306 — Renal Clearance & eGFR** — 15-Page Guide | ₦1,000 | [Buy Now →](https://selar.com/m/trusthealthtech) |
+| 4 | **MLS 206 — Malaria Parasite Density** — 15-Page Guide | ₦1,000 | [Buy Now →](https://selar.com/m/trusthealthtech) |
+| 5 | **MLS 205 — ABG & Henderson-Hasselbalch** — 15-Page Guide | ₦1,000 | [Buy Now →](https://selar.com/m/trusthealthtech) |
+| 6 | **MLS 204 — Serial Dilutions & MIC** — 15-Page Guide | ₦1,000 | [Buy Now →](https://selar.com/m/trusthealthtech) |
+| 7 | **MLS 203 — RBC Indices** — 15-Page Guide | ₦1,000 | [Buy Now →](https://selar.com/m/trusthealthtech) |
+| 8 | **MLS 203 — Manual Hemocytometer Dilution** — 15-Page Guide | ₦1,000 | [Buy Now →](https://selar.com/m/trusthealthtech) |
+| 9 | **MLS 202 — Beer-Lambert & Enzyme Kinetics** — 15-Page Guide | ₦1,000 | [Buy Now →](https://selar.com/m/trusthealthtech) |
+| 10 | **BBS 301 — Antibody Titration & Compatibility** — 15-Page Guide | ₦1,000 | [Buy Now →](https://selar.com/m/trusthealthtech) |
+| 11 | **THT — Master Lab Formula Cheat Sheet** — 15-Page Guide | ₦1,000 | COMING SOON |
+| 12 | **BBS 301 — Antibody Log2 Serialization Grids** — 15-Page Guide | ₦1,000 | COMING SOON |
+
+Complete Collection — Best Value — [Buy Complete Pack →](https://selar.com/m/trusthealthtech)
+
+**Pricing summary:** FREE Foundation = FREE • Core Lab 3-in-1 = ₦500 per level • Exam-Cracker = ₦1,000 per guide. All paid checkout on Selar.
 
 ### 📱 App + Web
 
@@ -82,6 +123,11 @@ FREE FOUNDATION CORRIDOR = FREE badge. EXAM CRACKERS GUIDE = PREMIUM badge. Sepa
 - Calculators work offline
 - Everything inside the app
 
+### 🛒 Store
+
+All paid PDFs checkout securely on Selar:
+**https://selar.com/m/trusthealthtech**
+
 ### 🛠️ Tech
 
 - Single-file `index.html` — HTML + CSS + JS
@@ -89,6 +135,7 @@ FREE FOUNDATION CORRIDOR = FREE badge. EXAM CRACKERS GUIDE = PREMIUM badge. Sepa
 - AI via `/.netlify/functions/chat` with `/api/chat` backup
 
 ---
+**Trust Health Tech (THT) | MLS PREP — LEARN. UNDERSTAND. EXCEL.**
 **Mission:** Quality MLS education, affordable for all. No student left behind.
 ---
 **© 2026 Trust HealthTech. All Rights Reserved.**
