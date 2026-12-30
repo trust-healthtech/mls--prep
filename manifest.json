@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "MLS PREP by TRUST HEALTH TECH",
+  "name": "MLS PREP by Trust Health Tech",
   "short_name": "MLS PREP",
-  "description": "A Medical Laboratory Science academic study companion by TRUST HEALTH TECH, supporting structured learning, CBT practice, interactive recall and clinical calculation tools.",
+  "description": "A Medical Laboratory Science academic study companion by Trust Health Tech, supporting structured learning, CBT practice, interactive recall and clinical calculation tools.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
