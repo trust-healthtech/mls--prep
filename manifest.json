@@ -1,29 +1,29 @@
 {
-  "id": "/",
-  "name": "MLS PREP",
+  "id": "./",
+  "name": "MLS PREP by TRUST HEALTH TECH",
   "short_name": "MLS PREP",
-  "start_url": "/",
-  "scope": "/",
+  "description": "A Medical Laboratory Science academic study companion by TRUST HEALTH TECH, supporting structured learning, CBT practice, interactive recall and clinical calculation tools.",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#ffffff",
-  "theme_color": "#0F766E",
-  "description": "MLS PREP - Medical Laboratory Science exam prep",
+  "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "/icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icon-512-maskable.png",
+      "src": "./icon-512-maskable.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
